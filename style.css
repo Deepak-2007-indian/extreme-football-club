@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: #111;
+    color: white;
+}
+
+nav {
+    position: fixed;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #b30000;
+}
+
+nav a {
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    transform: scale(1.2);
+    text-shadow: 0 0 10px red;
+}
+
+.section {
+    min-height: 100vh;
+    text-align: center;
+    padding-top: 120px;
+}
+
+h1 {
+    font-size: 60px;
+    color: red;
+}
+
+img {
+    width: 400px;
+    margin: 20px;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px red;
+}
+
+input {
+    padding: 10px;
+    margin: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background: red;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 70%;
+}
+
+th, td {
+    border: 1px solid red;
+    padding: 10px;
+}
+
+th {
+    background: red;
+}
+
+html {
+    scroll-behavior: smooth;
+}
